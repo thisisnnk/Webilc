@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webilc — Operations Made Simple</title>
+  <meta name="description"
+    content="Webilc designs custom web products to build systems and fix workflows that help businesses improve performance at every level.">
+
+  <!-- Google Fonts - Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand">Webilc</a>
+
+        <nav class="nav">
+          <a href="about.html" class="nav-link">About</a>
+          <a href="portfolio.html" class="nav-link">Portfolio</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-cta">
+          <a href="https://wa.me/917339648320?text=Hi%20Webilc%2C%20I%27m%20interested%20in%20building%20a%20custom%20system%20for%20my%20business.%20Let%27s%20connect!"
+            target="_blank" class="btn btn-primary">Build My System</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas id="hero-canvas" class="hero-canvas"></canvas>
+      <div class="hero-content">
+        <h1 class="hero-title">Operations Made Simple</h1>
+        <p class="hero-subtitle">We design custom web products to build systems and fix workflows that help businesses
+          improve performance at every level.</p>
+        <div class="hero-ctas">
+          <a href="https://wa.me/917339648320?text=Hi%20Webilc%2C%20I%27m%20interested%20in%20building%20a%20custom%20system%20for%20my%20business.%20Let%27s%20connect!"
+            target="_blank" class="btn btn-primary btn-large">Build My System</a>
+          <a href="portfolio.html" class="btn btn-secondary btn-large">View Our Portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" data-canvas>
+      <canvas class="section-canvas"></canvas>
+      <div class="container section-content">
+        <div class="services-header">
+          <p class="section-label animate-on-scroll">WHAT WE BUILD</p>
+          <h2 class="section-heading animate-on-scroll">Services</h2>
+        </div>
+
+        <div class="services-grid stagger-children">
+          <!-- Service Card 1 -->
+          <div class="service-card animate-on-scroll">
+            <div class="service-icon">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="3" width="10" height="10" rx="2" />
+                <rect x="19" y="3" width="10" height="10" rx="2" />
+                <rect x="3" y="19" width="10" height="10" rx="2" />
+                <rect x="19" y="19" width="10" height="10" rx="2" />
+              </svg>
+            </div>
+            <h3 class="service-title">Custom Web Development</h3>
+            <p class="service-description">Building scalable, secure web platforms tailored to your business operations
+              and long-term growth strategy.</p>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card animate-on-scroll">
+            <div class="service-icon">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 4v4M16 24v4M4 16h4M24 16h4" />
+                <circle cx="16" cy="16" r="6" />
+                <path d="M8 8l2.5 2.5M21.5 21.5L24 24M8 24l2.5-2.5M21.5 10.5L24 8" />
+              </svg>
+            </div>
+            <h3 class="service-title">Business Process Automation</h3>
+            <p class="service-description">Automating repetitive workflows with intelligent systems that reduce errors
+              and increase operational efficiency.</p>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card animate-on-scroll">
+            <div class="service-icon">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 16h6l4-8 6 16 4-8h4" />
+                <circle cx="4" cy="16" r="2" />
+                <circle cx="28" cy="16" r="2" />
+              </svg>
+            </div>
+            <h3 class="service-title">Workflow Optimization</h3>
+            <p class="service-description">Analyzing and restructuring workflows to eliminate friction and improve
+              clarity, speed, and performance.</p>
+          </div>
+        </div>
+
+        <div class="services-cta animate-on-scroll" style="text-align: center; margin-top: 48px;">
+          <a href="https://wa.me/917339648320?text=Hi%20Webilc%2C%20I%27m%20interested%20in%20building%20a%20custom%20system%20for%20my%20business.%20Let%27s%20connect!"
+            target="_blank" class="btn btn-primary">Build My System</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Work Section - Journey Line -->
+    <section class="section process" data-canvas>
+      <canvas class="section-canvas"></canvas>
+      <div class="container section-content">
+        <div class="process-header">
+          <p class="section-label animate-on-scroll">OUR PROCESS</p>
+          <h2 class="section-heading animate-on-scroll">How We Work</h2>
+        </div>
+
+        <div class="process-journey">
+          <div class="process-journey-line">
+            <div class="process-journey-line-progress"></div>
+          </div>
+
+          <!-- Step 1 - Left -->
+          <div class="process-step-journey">
+            <div class="process-step-node">01</div>
+            <div class="process-step-content-journey">
+              <h3 class="process-step-title-journey">Empathize: Strategy First, Then Development</h3>
+              <p class="process-step-description-journey">We begin by understanding your workflows, operational
+                bottlenecks, and business goals before building anything. This ensures we solve the right problem — not
+                just the visible one.</p>
+            </div>
+          </div>
+
+          <!-- Step 2 - Right -->
+          <div class="process-step-journey">
+            <div class="process-step-node">02</div>
+            <div class="process-step-content-journey">
+              <h3 class="process-step-title-journey">Define: System Architecture, Not Isolated Features</h3>
+              <p class="process-step-description-journey">We convert operational challenges into structured system
+                blueprints, designing connected workflows instead of disconnected solutions.</p>
+            </div>
+          </div>
+
+          <!-- Step 3 - Left -->
+          <div class="process-step-journey">
+            <div class="process-step-node">03</div>
+            <div class="process-step-content-journey">
+              <h3 class="process-step-title-journey">Ideate: Business-Led Solution Design</h3>
+              <p class="process-step-description-journey">We design automation logic, user flows, and system structures
+                aligned with real business processes — not just technical possibilities.</p>
+            </div>
+          </div>
+
+          <!-- Step 4 - Right -->
+          <div class="process-step-journey">
+            <div class="process-step-node">04</div>
+            <div class="process-step-content-journey">
+              <h3 class="process-step-title-journey">Wireframe: Clarity Before Complexity</h3>
+              <p class="process-step-description-journey">We structure dashboards, permissions, and data visibility to
+                reduce friction and improve decision-making speed.</p>
+            </div>
+          </div>
+
+          <!-- Step 5 - Left -->
+          <div class="process-step-journey">
+            <div class="process-step-node">05</div>
+            <div class="process-step-content-journey">
+              <h3 class="process-step-title-journey">Develop: Scalable, Risk-Reduced Execution</h3>
+              <p class="process-step-description-journey">We build secure, scalable systems with proper architecture,
+                documentation, and future-proof foundations — minimizing rebuilds and operational risk.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-cta animate-on-scroll" style="text-align: center; margin-top: 48px;">
+          <a href="https://wa.me/917339648320?text=Hi%20Webilc%2C%20I%27m%20interested%20in%20building%20a%20custom%20system%20for%20my%20business.%20Let%27s%20connect!"
+            target="_blank" class="btn btn-primary">Build My System</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section achievements" data-canvas>
+      <canvas class="section-canvas"></canvas>
+      <div class="container section-content">
+        <div class="achievements-header">
+          <p class="section-label animate-on-scroll">RESULTS WE DELIVER</p>
+          <h2 class="section-heading animate-on-scroll">Achievements</h2>
+        </div>
+
+        <div class="achievements-grid stagger-children">
+          <div class="achievement-item animate-on-scroll">
+            <div class="achievement-number" data-counter="60%+">0%+</div>
+            <p class="achievement-label">Average Workflow Acceleration</p>
+          </div>
+
+          <div class="achievement-item animate-on-scroll">
+            <div class="achievement-number" data-counter="40%+">0%+</div>
+            <p class="achievement-label">Reduction in Operational Errors</p>
+          </div>
+
+          <div class="achievement-item animate-on-scroll">
+            <div class="achievement-number" data-counter="100%">0%</div>
+            <p class="achievement-label">Projects Fully Digitized & Centralized</p>
+          </div>
+
+          <div class="achievement-item animate-on-scroll">
+            <div class="achievement-number" data-counter="8,000+">0+</div>
+            <p class="achievement-label">Manual Tasks Automated Annually</p>
+          </div>
+
+          <div class="achievement-item animate-on-scroll">
+            <div class="achievement-number" data-counter="3,500+">0+</div>
+            <p class="achievement-label">Operational Hours Optimized Per Year</p>
+          </div>
+
+          <div class="achievement-item animate-on-scroll">
+            <div class="achievement-number" data-counter="150+">0+</div>
+            <p class="achievement-label">Business Modules Architected</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section - Slideshow -->
+    <section class="section testimonials" data-canvas>
+      <canvas class="section-canvas"></canvas>
+      <div class="container section-content">
+        <div class="testimonials-header">
+          <p class="section-label animate-on-scroll">WHAT OUR CLIENTS SAY</p>
+          <h2 class="section-heading animate-on-scroll">Testimonials</h2>
+        </div>
+
+        <div class="testimonials-carousel">
+          <div class="testimonials-track">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+              </div>
+              <p class="testimonial-quote">"Our finance operations saw a major shift after implementing systems
+                developed by Webilc. GST reconciliation time reduced by 65%, errors dropped by 40%, and quotation
+                processing improved by 70%. With 100% financial data accessibility, decision-making is now faster and
+                more reliable."</p>
+              <p class="testimonial-author">Karuppasamy</p>
+              <p class="testimonial-role">Founder & CEO, PVT Engineering</p>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+              </div>
+              <p class="testimonial-quote">"Operational clarity improved significantly — order processing became 60%
+                faster, and pricing errors reduced by 45%. With over 3,500+ hours optimized annually, the structured
+                systems implemented in collaboration with Webilc strengthened both efficiency and compliance."</p>
+              <p class="testimonial-author">Thangavadivoo</p>
+              <p class="testimonial-role">Managing Director, PVT Engineering</p>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+              </div>
+              <p class="testimonial-quote">"Speed and consistency were critical for us. Itinerary creation became 65%
+                faster, content rework reduced by 50%, and consultant productivity improved by 40%. The workflow
+                automation delivered by Webilc has elevated how Adventure Holidays serves clients."</p>
+              <p class="testimonial-author">Kishore Ravi</p>
+              <p class="testimonial-role">Founder & CEO, Adventure Holidays</p>
+            </div>
+
+            <!-- Testimonial 4 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+              </div>
+              <p class="testimonial-quote">"From a coordination perspective, communication is now structured and
+                transparent. Productivity improved by 40%, with 100% organized record storage. Working closely with
+                Webilc, we've reduced follow-up confusion and improved internal response efficiency."</p>
+              <p class="testimonial-author">Vimal</p>
+              <p class="testimonial-role">Administrator, Adventure Holidays</p>
+            </div>
+
+            <!-- Testimonial 5 -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+              </div>
+              <p class="testimonial-quote">"Invoice preparation time reduced by 60%, and billing errors dropped by 45%
+                after implementing the system from Webilc. With centralized financial records, our documentation is now
+                accurate, compliant, and far more efficient."</p>
+              <p class="testimonial-author">Thilipan</p>
+              <p class="testimonial-role">Manager, Thilipan Constructions</p>
+            </div>
+
+            <!-- Duplicate cards for seamless loop -->
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+              </div>
+              <p class="testimonial-quote">"Our finance operations saw a major shift after implementing systems
+                developed by Webilc. GST reconciliation time reduced by 65%, errors dropped by 40%, and quotation
+                processing improved by 70%."</p>
+              <p class="testimonial-author">Karuppasamy</p>
+              <p class="testimonial-role">Founder & CEO, PVT Engineering</p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+              </div>
+              <p class="testimonial-quote">"Operational clarity improved significantly — order processing became 60%
+                faster, and pricing errors reduced by 45%. The structured systems strengthened both efficiency and
+                compliance."</p>
+              <p class="testimonial-author">Thangavadivoo</p>
+              <p class="testimonial-role">Managing Director, PVT Engineering</p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+                <svg viewBox="0 0 16 16">
+                  <path d="M8 0l2 6h6l-5 4 2 6-5-4-5 4 2-6-5-4h6z" />
+                </svg>
+              </div>
+              <p class="testimonial-quote">"Speed and consistency were critical for us. Itinerary creation became 65%
+                faster, content rework reduced by 50%, and consultant productivity improved by 40%."</p>
+              <p class="testimonial-author">Kishore Ravi</p>
+              <p class="testimonial-role">Founder & CEO, Adventure Holidays</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section contact" data-canvas>
+      <canvas class="section-canvas"></canvas>
+      <div class="container section-content">
+        <div class="contact-header">
+          <p class="section-label animate-on-scroll">LET'S CONNECT</p>
+          <h2 class="section-heading animate-on-scroll">Let's Build Something Together</h2>
+          <p class="contact-subtext animate-on-scroll">Have a project in mind? Share your details and we'll get back to
+            you shortly.</p>
+        </div>
+
+        <div class="contact-form-wrapper animate-scale">
+          <form class="contact-form">
+            <div class="form-group">
+              <label class="form-label" for="name">Full Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="mobile">Mobile Number</label>
+              <input type="tel" id="mobile" name="mobile" class="form-input" placeholder="Enter your mobile number"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email address"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Project Message</label>
+              <textarea id="message" name="message" class="form-textarea" rows="5"
+                placeholder="Briefly describe your project, goals, or requirements" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-large btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <p class="footer-brand-name">Webilc</p>
+          <p class="footer-brand-tagline">Operations Made Simple</p>
+          <p class="footer-brand-description">We design custom web products to build systems and fix workflows that help
+            businesses improve performance.</p>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-links-col">
+          <p class="footer-title">Quick Links</p>
+          <nav class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="index.html#services" class="footer-link">Services</a>
+            <a href="portfolio.html" class="footer-link">Case Studies</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact Column -->
+        <div class="footer-contact-col">
+          <p class="footer-title">Contact</p>
+          <div class="footer-contact">
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M8 15s6-4.5 6-9a6 6 0 0 0-12 0c0 4.5 6 9 6 9z" />
+                  <circle cx="8" cy="6" r="2" />
+                </svg>
+              </span>
+              Tamil Nadu, India
+            </div>
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M2 4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4z" />
+                  <path d="M2 4l6 4 6-4" />
+                </svg>
+              </span>
+              contact@webilc.com
+            </div>
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path
+                    d="M3 2l2.5 2.5a2 2 0 0 1 0 2.8L4 9a10 10 0 0 0 3 3l1.7-1.5a2 2 0 0 1 2.8 0L14 13a2 2 0 0 1 0 2.8l-.8.8a3 3 0 0 1-3.4.6A15 15 0 0 1 1.8 5.2a3 3 0 0 1 .6-3.4l.8-.8A2 2 0 0 1 5.2 1l.8.8z" />
+                </svg>
+              </span>
+              +91 XXXXX XXXXX
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2025 Webilc. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+
+</html>
