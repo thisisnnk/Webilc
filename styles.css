@@ -188,6 +188,18 @@ h6 {
   transform: scale(1.02);
 }
 
+.brand-logo {
+  height: 28px;
+  width: auto;
+  display: block;
+}
+
+.footer-brand-logo {
+  width: 100px;
+  height: auto;
+  margin-bottom: 8px;
+}
+
 .nav {
   display: flex;
   align-items: center;
@@ -646,6 +658,7 @@ h6 {
   color: var(--text-primary);
   line-height: 1;
   margin-bottom: 12px;
+  letter-spacing: -2px;
 }
 
 .achievement-label {
@@ -847,7 +860,7 @@ h6 {
 
 .form-input::placeholder,
 .form-textarea::placeholder {
-  color: var(--text-muted);
+  color: #c8c8c8;
 }
 
 .form-input:focus,
@@ -1229,8 +1242,8 @@ h6 {
    ============================================ */
 
 .footer {
-  background-color: var(--bg-dark);
-  color: var(--text-light);
+  background-color: var(--bg-primary);
+  color: var(--text-body);
   padding: 60px 0 0;
   position: relative;
 }
@@ -1245,7 +1258,7 @@ h6 {
 .footer-brand-name {
   font-size: 20px;
   font-weight: var(--font-semibold);
-  color: var(--text-light);
+  color: var(--text-primary);
   margin-bottom: 8px;
 }
 
@@ -1267,7 +1280,7 @@ h6 {
 .footer-title {
   font-size: 14px;
   font-weight: var(--font-semibold);
-  color: var(--text-light);
+  color: var(--text-primary);
   margin-bottom: 20px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -1288,7 +1301,7 @@ h6 {
 }
 
 .footer-link:hover {
-  color: var(--text-light);
+  color: var(--text-primary);
   transform: translateX(5px);
 }
 
@@ -1310,7 +1323,7 @@ h6 {
 }
 
 .footer-contact-item:hover {
-  color: var(--text-light);
+  color: var(--text-primary);
 }
 
 .footer-contact-icon {
@@ -1324,7 +1337,7 @@ h6 {
 }
 
 .footer-bottom {
-  border-top: 1px solid var(--border-dark);
+  border-top: 1px solid var(--border-color);
   padding: 24px 0;
   text-align: center;
 }
